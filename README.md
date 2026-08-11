@@ -2,6 +2,8 @@
 
 A client-side web application that converts **FBX** models locally in the browser using **Assimp compiled to WebAssembly**.
 
+![FBX Geo Converter](docs/images/App1.png)
+
 The workflow would be as follows:
 
 1) Generate a **FBX** model from your original BIM models using your preferred authoring tool (Autodesk Revit / Navisworks / AutoCAD / Civil 3D / others)
@@ -9,6 +11,10 @@ The workflow would be as follows:
 3) Edit the geo-location data on the imported **GLB** on Google Earth Web. The provided **KML** can also be imported to Google Earth, and it geo-locates a reference to support the user.
 
 The application is designed for static hosting on **GitHub Pages**. User FBX files are processed in the browser and are not uploaded to a conversion server.
+
+**[Open FBX Geo Converter →](https://diegogonzalezcloud.github.io/FBX-Geo-Converter/)**
+
+![FBX Geo Converter](docs/images/caceres_ex2.png)
 
 ## Features
 
@@ -43,9 +49,20 @@ The application is designed for static hosting on **GitHub Pages**. User FBX fil
 
 `assimp.js` and `assimp.wasm` are intentionally **not committed**. GitHub Actions builds them automatically before every Pages deployment.
 
+## 🧪 Try the sample model
+
+Want to test the converter without using your own FBX file?
+
+A sample FBX model of Cáceres is included in this repository together
+with a step-by-step Google Earth Web tutorial.
+
+**[Download the sample and follow the tutorial →](docs/examples/caceres/README.md)**
+
 ## Google Earth Web workflow
 
 The application generates a **GLB** 3D model from a **FBX** 3D model provided by the user (potentially exported either from Autodesk Revit / Navisworks / AutoCAD / Civil 3D.
+
+**[Open FBX Geo Converter →](https://diegogonzalezcloud.github.io/FBX-Geo-Converter/)**
 
 Use the downloaded **GLB** from the app and Import on Google Earth (earth.google.com). For this use the command "Import File" on the "File" menu, located on the Google Earth ribbon.
 You can avoid downloading the KML (and even inserting the geo-location data on the app), as you will need to edit on Google Earth the uploaded **GLB** and add manually the geolocation
@@ -54,6 +71,8 @@ data (latitude, longitude, altitude...).
 The application also creates a **reference KML placemark** at the entered coordinates. Import the reference KML and the GLB separately and use the placemark as the geographic positioning reference.
 
 The **GLB + KML ZIP** is only a convenience download. It is not a KMZ and does not embed the GLB into KML.
+
+![FBX Geo Converter](docs/images/caceres_ex.png)
 
 ## Georeferencing
 

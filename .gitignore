@@ -13,3 +13,5 @@ web/assimp.wasm
 Thumbs.db
 .vscode/
 .idea/
+
+desktop.ini

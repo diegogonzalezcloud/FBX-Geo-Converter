@@ -7,7 +7,7 @@ For an existing repository, replace the updated source files and run:
 ```bash
 git status
 git add .
-git commit -m "Update FBX Geo Converter to 1.0.1"
+git commit -m "Update FBX Geo Converter to 1.0.2"
 git push
 ```
 
