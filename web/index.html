@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="description" content="Local FBX converter for DAE, Google Earth Pro KMZ, and GLB + reference KML for Google Earth Web." />
+  <meta name="description" content="Local FBX converter for DAE and Google Earth Web GLB + reference KML." />
   <title>FBX Geo Converter</title>
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -42,13 +42,13 @@
 
       <div class="grid">
         <label><span data-i18n="lat">WGS84 latitude</span>
-          <input id="latitude" type="number" step="any" min="-90" max="90" value="0" />
+          <input id="latitude" type="text" inputmode="decimal" value="0" autocomplete="off" />
         </label>
         <label><span data-i18n="lon">WGS84 longitude</span>
-          <input id="longitude" type="number" step="any" min="-180" max="180" value="0" />
+          <input id="longitude" type="text" inputmode="decimal" value="0" autocomplete="off" />
         </label>
         <label><span data-i18n="alt">Altitude (m)</span>
-          <input id="altitude" type="number" step="any" value="0" />
+          <input id="altitude" type="text" inputmode="decimal" value="0" autocomplete="off" />
         </label>
         <label><span data-i18n="altMode">Altitude mode</span>
           <select id="altitudeMode">
@@ -58,19 +58,20 @@
           </select>
         </label>
         <label><span data-i18n="heading">Heading / Z rotation (°)</span>
-          <input id="heading" type="number" step="any" value="0" />
+          <input id="heading" type="text" inputmode="decimal" value="0" autocomplete="off" />
         </label>
         <label><span data-i18n="tilt">Tilt / X rotation (°)</span>
-          <input id="tilt" type="number" step="any" value="0" />
+          <input id="tilt" type="text" inputmode="decimal" value="0" autocomplete="off" />
         </label>
         <label><span data-i18n="roll">Roll / Y rotation (°)</span>
-          <input id="roll" type="number" step="any" value="0" />
+          <input id="roll" type="text" inputmode="decimal" value="0" autocomplete="off" />
         </label>
         <label><span data-i18n="scale">Uniform scale</span>
-          <input id="scale" type="number" step="any" min="0.000001" value="1" />
+          <input id="scale" type="text" inputmode="decimal" value="1" autocomplete="off" />
         </label>
       </div>
-      <p class="hint" data-i18n="geoHint">Coordinates are embedded in the Google Earth Pro KMZ. For Google Earth Web, a reference KML point is generated to help place the GLB.</p>
+      <p class="hint" data-i18n="decimalHint">Decimal values accept either a dot or a comma, for example 39.4736308 or 39,4736308.</p>
+      <p class="hint" data-i18n="geoHint">For Google Earth Web, the app generates a reference KML point at these coordinates to help place the GLB.</p>
     </section>
 
     <section class="card actions-card">
@@ -90,11 +91,7 @@
         <div class="export-group">
           <h3 data-i18n="genericTitle">Generic model</h3>
           <button data-export="dae" data-i18n="downloadDae">Download DAE</button>
-        </div>
-        <div class="export-group">
-          <h3>Google Earth Pro</h3>
-          <button data-export="kmz" class="primary" data-i18n="downloadKmz">Download KMZ</button>
-          <p class="micro" data-i18n="kmzHint">Contains a Google Earth compatible DAE with polygon lists converted to triangles.</p>
+          <p class="micro" data-i18n="daeHint">COLLADA output for applications that support DAE.</p>
         </div>
         <div class="export-group">
           <h3>Google Earth Web</h3>
@@ -108,8 +105,8 @@
 
     <section class="card notes">
       <h2 data-i18n="notesTitle">Compatibility notes</h2>
-      <p data-i18n-html="notePro"><strong>Google Earth Pro:</strong> use KMZ. The app normalizes COLLADA polygon lists to triangles for better compatibility.</p>
       <p data-i18n-html="noteWeb"><strong>Google Earth Web:</strong> use GLB. The reference KML contains only a placemark at your coordinates; it does not embed the GLB.</p>
+      <p data-i18n-html="noteDecimal"><strong>Decimal separators:</strong> latitude, longitude, altitude and placement values accept either comma or dot. KML coordinates are normalized automatically.</p>
       <p data-i18n-html="noteTextures"><strong>Textures:</strong> this version focuses on geometry and basic materials. External or embedded FBX textures may need additional handling.</p>
     </section>
   </main>
