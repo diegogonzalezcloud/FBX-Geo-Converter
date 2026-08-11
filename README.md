@@ -30,21 +30,39 @@ The application is designed for static hosting on **GitHub Pages**. User FBX fil
 ## Repository layout
 
 ```text
-.
+FBX-Geo-Converter/
 ├── .github/
 │   └── workflows/
-│       └── deploy-pages.yml
+│       └── deploy-pages.yml       # Builds WASM and deploys GitHub Pages
+│
+├── docs/
+│   ├── examples/
+│   │   └── caceres/
+│   │       ├── Caceres.fbx        # Sample FBX model
+│   │       └── README.md          # Step-by-step sample tutorial
+│   │
+│   └── images/
+│       ├── App1.png               # Application screenshot
+│       ├── App2.png               # Application screenshot
+│       ├── caceres_ex.png         # Cáceres example
+│       └── caceres_ex2.png        # Cáceres example in Google Earth
+│
 ├── src/
-│   └── assimp_bridge.cpp
+│   └── assimp_bridge.cpp          # C++ bridge between Assimp and WebAssembly
+│
 ├── web/
-│   ├── index.html
-│   ├── app.js
-│   └── style.css
-├── CMakeLists.txt
-├── build.bat
-├── start.bat
-├── LICENSE
-└── VERSION
+│   ├── index.html                 # Application interface
+│   ├── app.js                     # Conversion, KML and UI logic
+│   └── style.css                  # Application styles
+│
+├── .gitignore                     # Files excluded from Git
+├── build.bat                      # Local Windows WASM build
+├── CMakeLists.txt                 # Assimp/Emscripten build configuration
+├── DEPLOY.md                      # GitHub Pages deployment notes
+├── LICENSE                        # MIT License
+├── README.md                      # Project documentation
+├── start.bat                      # Local development web server
+└── VERSION                        # Current application version
 ```
 
 `assimp.js` and `assimp.wasm` are intentionally **not committed**. GitHub Actions builds them automatically before every Pages deployment.
