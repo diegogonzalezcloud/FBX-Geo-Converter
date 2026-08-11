@@ -1,0 +1,15 @@
+# Local build artifacts
+build/
+build-wasm/
+dist/
+.emsdk/
+
+# Generated WebAssembly runtime (built by GitHub Actions for Pages)
+web/assimp.js
+web/assimp.wasm
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
