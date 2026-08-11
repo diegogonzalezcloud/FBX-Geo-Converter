@@ -76,6 +76,13 @@ with a step-by-step Google Earth Web tutorial.
 
 **[Download the sample and follow the tutorial →](docs/examples/caceres/README.md)**
 
+### 🌍 See the result in Google Earth
+
+You can also open the Cáceres example directly in Google Earth Web to see
+the expected result after converting and positioning the model.
+
+**[Open the Cáceres example in Google Earth →](https://earth.google.com/web/search/39%c2%b028%2725%2e07%22N+6%c2%b022%2708%2e72%22W/@39.47390118,-6.36918305,429.97522938a,172.56872332d,30y,-31.64346461h,58.94730711t,360r/data=CiwiJgokCSGOcEIPvUNAEeVqfay2u0NAGQ7M4BrodxnAIS0D8mNEhRnAQgIIATIpCicKJQohMUpNY1hBN1BBY0VoTlRPaHd2U3JERXd3S0lzUWd2N2dQIAE6AwoBMEICCABKCAiRtZ3uAxAB?authuser=0)**
+
 ## Google Earth Web workflow
 
 The application generates a **GLB** 3D model from a **FBX** 3D model provided by the user (potentially exported either from Autodesk Revit / Navisworks / AutoCAD / Civil 3D.
