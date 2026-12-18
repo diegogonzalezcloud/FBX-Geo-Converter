@@ -43,6 +43,8 @@ jobs:
           mkdir -p dist
           cp web/index.html web/app.js web/style.css dist/
           cp build/assimp.js build/assimp.wasm dist/
+          cp llms.txt LICENSE dist/
+          mkdir -p dist/docs/images && cp docs/images/App1.png dist/docs/images/
           touch dist/.nojekyll
 
       - name: Configure Pages

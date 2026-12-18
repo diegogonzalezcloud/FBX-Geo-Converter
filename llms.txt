@@ -1,0 +1,31 @@
+# FBX Geo Converter
+
+> Free, open-source web app that converts FBX models in the browser with Assimp compiled to WebAssembly: FBX to GLB (for Google Earth Web and glTF tools), FBX to DAE (COLLADA), plus a reference KML placemark to position the model. Files are never uploaded. MIT licence.
+
+- App: https://diegogonzalezcloud.github.io/FBX-Geo-Converter/
+- Source: https://github.com/diegogonzalezcloud/FBX-Geo-Converter
+- Author: Diego González Pascual. Not an official Autodesk or Google product.
+
+## Workflow
+
+1. Export an FBX from Autodesk Revit, Navisworks, AutoCAD, Civil 3D or another tool.
+2. Convert it to GLB (Google Earth Web only imports GLB) or DAE, and enter latitude, longitude, altitude, heading, tilt, roll and scale (dot or comma as decimal separator).
+3. Download the GLB, the reference KML, or a ZIP with both (not a KMZ).
+4. In Google Earth Web, import the GLB (File → Import file) and place it using the KML placemark: Google Earth Web does not geolocate GLB files automatically.
+
+## Example
+
+- docs/examples/caceres/: Caceres.fbx sample model and instructions.
+
+## Build
+
+- assimp.js and assimp.wasm are not committed: GitHub Actions builds them with Emscripten (CMakeLists.txt, src/assimp_bridge.cpp) and publishes web/ to GitHub Pages. Local build: build.bat, start.bat.
+
+## Limits
+
+Geometry and basic materials only; external or embedded textures may need extra work. Large files need a lot of browser memory.
+
+## Related
+
+- Autodesk Forma Build Assets to KML: https://diegogonzalezcloud.github.io/autodesk-forma-2-KML/
+- IFC to Esri SLPK: https://diegogonzalezcloud.github.io/ifc-2-SLPK/
